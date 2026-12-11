@@ -32,6 +32,10 @@ talks and votes on Telegram and Discord. Nothing is decided in Linear.
 4. When you are ready, press **C** to write your own. **Start here** gives five lines to copy.
 5. Tune the notifications in your own settings, so Linear tells you only what you want to hear.
 
+Have an hour? [Spend a first hour in Linear](https://github.com/Octagon-Religious-Research-Group-ORG/ops-standard-operating-procedures-public/blob/main/tutorials/SPEND-A-FIRST-HOUR-IN-LINEAR.md)
+walks through the same steps slowly, with what you should see at each one. The rules behind it are in
+[SOP-OPS-901, Linear beside GitHub](https://github.com/Octagon-Religious-Research-Group-ORG/ops-standard-operating-procedures-public/blob/main/OPS/SOP-OPS-901-linear-beside-github.md).
+
 ## How it fits with the rest
 
 - **ORG decides by vote,** as always, in ORG (Voting) on Telegram. Linear shows what is open and where it stands.
