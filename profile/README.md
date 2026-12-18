@@ -7,6 +7,10 @@
 <p align="center"><sub><a href="https://octagon-religious-research-group-org.github.io/replay/">Play it again</a></sub></p>
 
 <p align="center">
+  <a href="https://octagon-religious-research-group-org.github.io/calendar/"><img alt="ORG Calendar: gatherings, in Google Calendar or any app" src="https://img.shields.io/badge/ORG_Calendar-gatherings,_Google_first-059669?style=for-the-badge&logo=googlecalendar&logoColor=white"></a>
+</p>
+
+<p align="center">
   <a href="https://orgspirituality.org"><img alt="Website: orgspirituality.org" src="https://img.shields.io/badge/website-orgspirituality.org-5800FF?style=flat-square"></a>
   <a href="https://octagon-religious-research-group-org.github.io/"><img alt="Entry portal" src="https://img.shields.io/badge/entry-portal-9a4dff?style=flat-square"></a>
   <a href="https://octagon-religious-research-group-org.github.io/changelog-astro-public/"><img alt="ORG AstroLog: changelog and library" src="https://img.shields.io/badge/AstroLog-changelog_%26_library-e9be72?style=flat-square"></a>
