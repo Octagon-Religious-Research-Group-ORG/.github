@@ -18,6 +18,8 @@ anyone who has reduced motion turned on.
 `my-template/decks-template/welcome.marp.md`, in O-R-G emerald). Only welcome decks live here; members-only decks live in
 the private reading room. Commit subjects start with a gitmoji ([CONTRIBUTING.md](CONTRIBUTING.md)).
 
+[`COACH.md`](COACH.md) is for a helper or a person arriving: who looks after this home, how a change travels, and what a helper never does. [`CONTACTS.md`](CONTACTS.md) says who to reach for what. [How a helper works here](decks/for-the-community.marp.pdf) is a short deck ([source](decks/for-the-community.marp.md)).
+
 ## License
 
 Code is MIT ([`LICENSE`](LICENSE)); written content is CC BY-SA 4.0 ([`LICENSE-CONTENT`](LICENSE-CONTENT)).
