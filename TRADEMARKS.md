@@ -1,5 +1,13 @@
 # Trademarks and Marks
 
+## In short
+
+- The names, logos and marks here are not free to reuse, even though the code and words are openly licensed.
+- You may use a name to say what something is or where it came from.
+- Do not make it look as if its owner endorses you.
+
+## Whose names these are
+
 The name **Octagon Religious-Research Group** and **ORG**, the octagon logo, its artwork and ORG's
 other marks belong to the Octagon Religious-Research Group.
 
